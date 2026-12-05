@@ -32,4 +32,3 @@ Async with tokio, TLS via rustls.
 | [HotelManagementWeb](https://github.com/ryndearu/HotelManagementWeb) | Hotel room management web app | Node.js, HTML, CSS, JS |
 | [MaxTempPrediction](https://github.com/ryndearu/MaxTempPrediction) | Maximum temperature prediction with a Streamlit app | Python, Jupyter |
 | [MekdiMenuClone](https://github.com/ryndearu/MekdiMenuClone) | McDonald's menu clone | Java |
-| [taste-sync](https://github.com/ryndearu/taste-sync) | Auto-synced mirror of taste-skill as a Claude plugin marketplace | JavaScript |
