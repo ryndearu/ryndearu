@@ -27,6 +27,7 @@ Async with tokio, TLS via rustls.
 | project | what it is | stack |
 | --- | --- | --- |
 | [ytarchive-rs](https://github.com/ryndearu/ytarchive-rs) | Archive YouTube livestreams from the start | Rust |
+| [resource-usage](https://github.com/ryndearu/resource-usage) | Minimal always-on-top resource usage overlay | C |
 | [HotelBookingApp](https://github.com/ryndearu/HotelBookingApp) | Android hotel booking app | Kotlin |
 | [HotelManagementWeb](https://github.com/ryndearu/HotelManagementWeb) | Hotel room management web app | Node.js, HTML, CSS, JS |
 | [MaxTempPrediction](https://github.com/ryndearu/MaxTempPrediction) | Maximum temperature prediction with a Streamlit app | Python, Jupyter |
