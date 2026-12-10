@@ -2,9 +2,6 @@
 
 I like building small, efficient, sharp tools, especially CLIs that do one job well.
 
-🎓 Informatics student at Universitas Sebelas Maret  
-📍 Surakarta, Central Java, Indonesia  
-
 ## tech
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
