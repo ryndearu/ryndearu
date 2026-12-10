@@ -4,7 +4,6 @@ I like building small, efficient, sharp tools, especially CLIs that do one job w
 
 🎓 Informatics student at Universitas Sebelas Maret  
 📍 Surakarta, Central Java, Indonesia  
-🔐 Interested in network security and data analysis
 
 ## tech
 
@@ -20,8 +19,11 @@ I like building small, efficient, sharp tools, especially CLIs that do one job w
 
 ### [ytarchive-rs](https://github.com/ryndearu/ytarchive-rs)
 
-Archive YouTube livestreams from the start, a Rust port of ytarchive.
-Async with tokio, TLS via rustls.
+Archive YouTube livestreams from the start, a Rust port of ytarchive. Async with tokio, TLS via rustls.
+
+### [resource-usage](https://github.com/ryndearu/resource-usage)
+
+Minimal CPU/GPU/RAM/VRAM overlay for Windows and Linux Wayland. Pure C11 with zero dependencies.
 
 ## projects
 
