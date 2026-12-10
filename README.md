@@ -1,6 +1,6 @@
 # hi, i'm brian 👋
 
-I like building small, sharp tools, especially CLIs that do one job well.
+I like building small, efficient, sharp tools, especially CLIs that do one job well.
 
 🎓 Informatics student at Universitas Sebelas Maret  
 📍 Surakarta, Central Java, Indonesia  
